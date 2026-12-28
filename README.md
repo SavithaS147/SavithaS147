@@ -1,10 +1,10 @@
-&#x20;\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7E22CE,100\:C084FC&height=200&section=header&text=Savitha%20S.&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Competitive%20Programmer%20%7C%20Software%20Developer&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:4C1D95,50:7E22CE,100\:C084FC\&height=200\&section=header\&text=Savitha%20S.\&fontSize=52\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Competitive%20Programmer%20%7C%20Software%20Developer\&descAlignY=60\&descSize=16)" width="100%" /> \</p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7E22CE,100:C084FC&height=200&section=header&text=Savitha%20S.&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Competitive%20Programmer%20%7C%20Software%20Developer&descAlignY=60&descSize=16" width="100%" /> </p>
 
-\<h3 align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=C%2B%2B+%7C+Data+Structures+%26+Algorithms;Competitive+Programming+Enthusiast;Learning+by+Building+Projects;Problem+Solving+%7C+Continuous+Learning;Growing+One+Problem+at+a+Time](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&width=650\&lines=C%2B%2B+%7C+Data+Structures+%26+Algorithms;Competitive+Programming+Enthusiast;Learning+by+Building+Projects;Problem+Solving+%7C+Continuous+Learning;Growing+One+Problem+at+a+Time)." /> \</h3>
+<h3 align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=C%2B%2B+%7C+Data+Structures+%26+Algorithms;Competitive+Programming+Enthusiast;Learning+by+Building+Projects;Problem+Solving+%7C+Continuous+Learning;Growing+One+Problem+at+a+Time" /> </h3>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Focus-Problem%20Solving-9333EA?style=for-the-badge](https://img.shields.io/badge/Focus-Problem%20Solving-9333EA?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Language-C%2B%2B-A78BFA?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/Language-C%2B%2B-A78BFA?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Mindset-Continuous%20Learning-C084FC?style=for-the-badge](https://img.shields.io/badge/Mindset-Continuous%20Learning-C084FC?style=for-the-badge)" /> \</p>
+<p align="center"> <img src="https://img.shields.io/badge/Focus-Problem%20Solving-9333EA?style=for-the-badge" /> <img src="https://img.shields.io/badge/Language-C%2B%2B-A78BFA?style=for-the-badge&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/Mindset-Continuous%20Learning-C084FC?style=for-the-badge" /> </p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=SavithaS147&label=Profile%20Views&color=8B5CF6&style=flat](https://komarev.com/ghpvc/?username=SavithaS147\&label=Profile%20Views\&color=8B5CF6\&style=flat)" /> \</p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=SavithaS147&label=Profile%20Views&color=8B5CF6&style=flat" /> </p>
 
 ---
 
@@ -21,25 +21,25 @@ I believe in improving through consistent practice, understanding concepts deepl
 - 🌱 Currently exploring JavaScript, React.js and Node.js.
 - 🔍 Interested in software engineering, AI and emerging technologies.
 
-\<p align="center">
-&#x20; \<i>Learn the concept. Solve the problem. Build something. Improve continuously. ✨\</i>
-\</p>
+<p align="center"> <i>Learn the concept. Solve the problem. Build something. Improve continuously. ✨</i> </p>
 
 ---
+
+
+
 
 ## ♡ My Coding Journey
 
 Competitive programming is one of my major interests. I enjoy approaching different problems, understanding their logic, exploring efficient solutions and improving my algorithmic thinking.
 
-\<p align="center">   \<a href="[https://www.leetcode.com/u/S_Savitha/](https://www.leetcode.com/u/S_Savitha/)">     \<img src="[https://cdn.simpleicons.org/leetcode/FFA116](https://cdn.simpleicons.org/leetcode/FFA116)" width="38" alt="LeetCode" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://www.codechef.com/users/savitha147](https://www.codechef.com/users/savitha147)">     \<img src="[https://cdn.simpleicons.org/codechef/8B5CF6](https://cdn.simpleicons.org/codechef/8B5CF6)" width="38" alt="CodeChef" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://codeforces.com/profile/S_Savitha1477](https://codeforces.com/profile/S_Savitha1477)">     \<img src="[https://cdn.simpleicons.org/codeforces/9333EA](https://cdn.simpleicons.org/codeforces/9333EA)" width="38" alt="Codeforces" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://atcoder.jp/users/SavithaS](https://atcoder.jp/users/SavithaS)">     \<img src="[https://cdn.simpleicons.org/atcoder/C084FC](https://cdn.simpleicons.org/atcoder/C084FC)" width="38" alt="AtCoder" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://www.hackerrank.com/profile/717825p249](https://www.hackerrank.com/profile/717825p249)">     \<img src="[https://cdn.simpleicons.org/hackerrank/7C3AED](https://cdn.simpleicons.org/hackerrank/7C3AED)" width="38" alt="HackerRank" />   \</a> \</p>
-
-\<p align="center">
-&#x20; \<a href="[https://www.leetcode.com/u/S_Savitha/](https://www.leetcode.com/u/S_Savitha/)">LeetCode\</a> ·
-&#x20; \<a href="[https://www.codechef.com/users/savitha147](https://www.codechef.com/users/savitha147)">CodeChef\</a> ·
-&#x20; \<a href="[https://codeforces.com/profile/S_Savitha1477](https://codeforces.com/profile/S_Savitha1477)">Codeforces\</a> ·
-&#x20; \<a href="[https://atcoder.jp/users/SavithaS](https://atcoder.jp/users/SavithaS)">AtCoder\</a> ·
-&#x20; \<a href="[https://www.hackerrank.com/profile/717825p249](https://www.hackerrank.com/profile/717825p249)">HackerRank\</a>
-\</p>
+<p align="center">
+  <a href="https://www.codechef.com/users/savitha147"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/S_Savitha/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://codeforces.com/profile/S_Savitha1477"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://atcoder.jp/users/SavithaS"><img src="https://img.shields.io/badge/AtCoder-222222?style=for-the-badge" /></a>
+  <a href="https://www.geeksforgeeks.org/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
+  <a href="https://www.hackerrank.com/profile/717825p249"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
+</p>
 
 ### ✧ Highlights
 
@@ -58,21 +58,17 @@ Competitive programming is one of my major interests. I enjoy approaching differ
 
 ### ୨୧ Programming Languages
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,c,java,python,js&theme=dark](https://skillicons.dev/icons?i=cpp,c,java,python,js\&theme=dark)" />
-\</p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=cpp,c,java,python,js&theme=dark" /> </p>
 
 ### ୨୧ Web Development
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark](https://skillicons.dev/icons?i=html,css,react,nodejs\&theme=dark)" />
-\</p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark" /> </p>
 
 ### ୨୧ Tools & Databases
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postgres,oracle&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postgres,oracle\&theme=dark)" /> \</p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,oracle&theme=dark" /> </p>
 
-\<p align="center">   \<i>Currently learning JavaScript, React.js, Node.js and backend development. 🌱\</i> \</p>
+<p align="center"> <i>Currently learning JavaScript, React.js, Node.js and backend development. 🌱</i> </p>
 
 ---
 
@@ -91,7 +87,7 @@ A collaborative skill-sharing platform designed to connect people through knowle
 - Skill-based connections.
 - Interactive communication and learning features.
 
-`HTML` `CSS` `JavaScript` `Browser Local Storage`
+`HTML` `CSS` `JavaScript` `Node.js` `Express.js` `PostgreSQL`
 
 ### 02 ✦ HAZARD FUSION AI
 
@@ -108,33 +104,26 @@ A team project focused on combining flood-related information into a multilingua
 
 [Explore HAZARD FUSION AI →](https://github.com/SavithaS147/hazard-alert-fusion)
 
-### 03 ✦ Traveloop
-
-**Smart & Collaborative Travel Planning**
-
-A travel planning platform focused on personalized multi-city itineraries, budget estimation, timeline visualization and destination exploration.
-
-[Explore Traveloop →](https://github.com/SavithaS147/Traveloop)
-
 ---
+## ✨ Beyond the Classroom
 
-## 📊 GitHub Activity
+I believe learning doesn't stop with academic coursework. I enjoy exploring new concepts, sharing knowledge and turning curiosity into practical experience.
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SavithaS147&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A78BFA](https://github-readme-stats.vercel.app/api?username=SavithaS147\&show_icons=true\&theme=midnight-purple\&hide_border=true\&bg_color=0D1117\&title_color=C084FC\&icon_color=A78BFA)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SavithaS147&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC](https://github-readme-stats.vercel.app/api/top-langs/?username=SavithaS147\&layout=compact\&theme=midnight-purple\&hide_border=true\&bg_color=0D1117\&title_color=C084FC)" />
-\</p>
+- 📚 **Self-Learner:** Independently explore programming languages, frameworks and technical concepts beyond the classroom.
+- 🎤 **Knowledge Sharer:** Explore and explain technical topics through seminars, including Topological Sort and OS Journaling File System.
+- 🧠 **Problem Solver:** Enjoy breaking complex problems into smaller steps and finding logical solutions.
+- 🛠️ **Hands-on Learner:** Prefer understanding concepts through implementation, experimentation and project development.
+- 🤝 **Collaborative Thinker:** Enjoy exchanging ideas, discussing approaches and learning through teamwork.
+- 🔍 **Curious Explorer:** Interested in discovering how different technologies work together to solve real-world problems.
+- 🌱 **Consistent Improver:** Believe in progress through practice, feedback, patience and continuous learning.
 
-\<p align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=SavithaS147&theme=midnight-purple&hide_border=true&background=0D1117&ring=C084FC&fire=A78BFA&currStreakLabel=C084FC](https://streak-stats.demolab.com?user=SavithaS147\&theme=midnight-purple\&hide_border=true\&background=0D1117\&ring=C084FC\&fire=A78BFA\&currStreakLabel=C084FC)" />
-\</p>
-
----
+<p align="center">
+  <i>Curiosity drives learning. Practice builds confidence. Experience creates growth. 💜</i>
+</p>
 
 ## 🎓 Education & Certifications
 
-**B.E. Computer Science and Engineering**
-Karpagam College of Engineering | 2025–2029
+**B.E. Computer Science and Engineering** Karpagam College of Engineering | 2025–2029
 
 - 📜 C Programming Training — Spoken Tutorial, IIT Bombay (92.50%).
 - 📚 25 CodeChef DSA course certificates.
@@ -155,18 +144,10 @@ Karpagam College of Engineering | 2025–2029
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7E22CE,100\:C084FC&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4C1D95,50:7E22CE,100\:C084FC\&height=120\&section=footer)" width="100%" />
-\</p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7E22CE,100:C084FC&height=120&section=footer" width="100%" /> </p>
 
-\<h3 align="center">୨୧ Thanks for visiting my coding space! 💜\</h3>
+<h3 align="center">୨୧ Thanks for visiting my coding space! 💜</h3>
 
-\<p align="center">
-&#x20; \<i>Think logically. Code consistently. Build meaningfully. Grow continuously.\</i>
-\</p>
+<p align="center"> <i>Think logically. Code consistently. Build meaningfully. Grow continuously.</i> </p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Keep-Learning-8B5CF6?style=flat-square](https://img.shields.io/badge/Keep-Learning-8B5CF6?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Keep-Building-A78BFA?style=flat-square](https://img.shields.io/badge/Keep-Building-A78BFA?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Keep-Growing-C084FC?style=flat-square](https://img.shields.io/badge/Keep-Growing-C084FC?style=flat-square)" />
-\</p>
+<p align="center"> <img src="https://img.shields.io/badge/Keep-Learning-8B5CF6?style=flat-square" /> <img src="https://img.shields.io/badge/Keep-Building-A78BFA?style=flat-square" /> <img src="https://img.shields.io/badge/Keep-Growing-C084FC?style=flat-square" /> </p>
